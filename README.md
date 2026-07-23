@@ -1,4 +1,3 @@
-@"
 # 🎓 Student Placement Prediction System
 
 A comprehensive machine learning project that predicts student placement outcomes based on academic performance, skills, internships, and projects.
@@ -149,15 +148,15 @@ Confidence: 62.84%
 
 | Chart | Description |
 |-------|-------------|
-| ![Placement Distribution](Figure_1.png) | Placement Distribution (Pie Chart) |
-| ![Feature Bar Chart](Figure_2.png) | Feature-wise Bar Chart |
-| ![Correlation Heatmap](Figure_3.png) | Feature Correlation Heatmap |
-| ![Confusion Matrix](Figure_4.png) | Confusion Matrix |
-| ![ROC Curve](Figure_5.png) | ROC Curve |
-| ![Feature Importance](Figure_6.png) | Feature Importance (Horizontal Bar) |
-| ![Prediction Summary](Figure_7.png) | Prediction Summary |
+| ![Placement Distribution](outputs/Figure_1.png) | Placement Distribution (Pie Chart) |
+| ![Feature Bar Chart](outputs/Figure_2.png) | Feature-wise Bar Chart |
+| ![Correlation Heatmap](outputs/Figure_3.png) | Feature Correlation Heatmap |
+| ![Confusion Matrix](outputs/Figure_4.png) | Confusion Matrix |
+| ![ROC Curve](outputs/Figure_5.png) | ROC Curve |
+| ![Feature Importance](outputs/Figure_6.png) | Feature Importance (Horizontal Bar) |
+| ![Prediction Summary](outputs/Figure_7.png) | Prediction Summary |
 
-*(Place `Figure_1.png` – `Figure_7.png` in the repo root, or update the paths above to match your `outputs/` folder.)*
+*(Figures are read from the `outputs/` folder in this repo.)*
 
 ## 💡 Recommendations
 
