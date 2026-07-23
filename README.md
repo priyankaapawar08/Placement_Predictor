@@ -109,15 +109,3 @@ python placement_prediction.py
 - Matplotlib
 - Seaborn
 
-## 📝 License
-
-This project is open source and available for educational purposes.
-
-## 👤 Author
-
-Created as a machine learning placement prediction project.
-
-## 🙏 Acknowledgments
-
-Dataset generated for educational and demonstration purposes.
-"@ | Out-File -FilePath README.md -Encoding UTF8
